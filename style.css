@@ -1,0 +1,48 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family: 'Poppins','sans-serif';
+}
+
+body{
+    background-color:rgb(48, 48, 52);
+    text-align:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:350px;
+    height:380px;
+    background-color:white;
+    margin:200px auto;
+    padding:15px 5px;
+    border-radius:15px;
+    box-shadow:0 0 20px black;
+}
+#Header{
+    font-size:15px;
+    margin:10px 16px;
+    text-align:left;
+}
+.input-box{
+    border:0.1rem solid rgb(159, 159, 237);
+    width:300px;
+    height:45px;
+    padding-left:10px;
+    border-radius:15px;
+    margin:5px;
+    font-size:15px;
+}
+.main img{
+    margin:20px auto;
+}
+.generate-btn{
+    width:300px;
+    height:45px;
+    background-color:blue;
+    color:white;
+    border:none;
+    border-radius:15px;
+}
